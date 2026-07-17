@@ -1,21 +1,21 @@
 <div align="center">
 
-# 🎮 GameHub — Downloads
+# 🎮 Ludix — Downloads
 
 **Turn your Windows PC into a modern console — fullscreen, borderless, controller-ready.**
 
-[⬇️ Download the latest installer](https://github.com/Davienzomq/GameHub-releases/releases/latest/download/GameHub_1.0.0_x64-setup.exe) · [🌐 Website](https://gamehubpc.vercel.app/)
+[⬇️ Download the latest installer](https://github.com/Davienzomq/Ludix-releases/releases/latest/download/Ludix_1.0.0_x64-setup.exe) · [🌐 Website](https://ludix.vercel.app/)
 
 </div>
 
 ---
 
-This repository hosts the **official installers** for GameHub. The application source code lives in a private repository.
+This repository hosts the **official installers** for Ludix. The application source code lives in a private repository.
 
 ## Requirements
 
 - Windows 10 / 11 (64-bit)
-- Administrator rights (GameHub needs them to close/open elevated games)
+- Administrator rights (Ludix needs them to close/open elevated games)
 
 ## Notes
 
